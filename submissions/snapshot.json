@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T07:41:38Z",
+  "generated_at": "2026-12-16T07:46:01Z",
   "installation_id": "66a17e8d-6d0f-4d87-80d3-07d07c27797e",
   "integrity_flags": [],
-  "log_head_hash": "a9d41c2f8da42735b7b28215517e47eb36110fbb8834c3cf74c05ae86fc8a32a",
-  "log_head_seq": 30,
-  "previous_commit": "5126d1f3b3ce1b9306f022c1c41e820b389f29d0",
-  "previous_snapshot_hash": "fae1a261f31927c060542655871c4f5534dcb6b4f53d789b62db7460e063b8fe",
+  "log_head_hash": "d2bf62def89d70868fc22db8d30cf016f5615e4c826ed9a2a3c347e135715d41",
+  "log_head_seq": 43,
+  "previous_commit": "6e2cbb8cd0e061929af1ce9adf3c45e3b8cb3c10",
+  "previous_snapshot_hash": "3aeaf9e916d224101f139355959c2055d84dfdd5efb767b48241f3632804331e",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7efc3874-94a5-470b-95d3-0899410609d7",
+  "snapshot_id": "7cc0deb6-661e-4b6a-ac5c-3c85cfc8ab81",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-16T07:37:32Z",
         "id": "independent_thinker"
+      },
+      {
+        "earned_at": "2026-12-16T07:41:54Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -175,7 +179,7 @@
           },
           {
             "activity_id": "m2-fix-palindrome",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -211,15 +215,6 @@
           },
           {
             "activity_id": "m2-palindrome-cleanup",
-            "attempts": 1,
-            "best_score": {
-              "max": 1,
-              "score": 1
-            },
-            "passed": true
-          },
-          {
-            "activity_id": "m2-predict-reverse",
             "attempts": 2,
             "best_score": {
               "max": 1,
@@ -228,8 +223,17 @@
             "passed": true
           },
           {
+            "activity_id": "m2-predict-reverse",
+            "attempts": 3,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
+          },
+          {
             "activity_id": "m2-valid-palindrome",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -238,7 +242,7 @@
           },
           {
             "activity_id": "m2-window-clues",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -248,7 +252,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 12,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m2-pointers-window"
       },
       {
@@ -620,7 +627,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 148
+    "xp_total": 152
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",

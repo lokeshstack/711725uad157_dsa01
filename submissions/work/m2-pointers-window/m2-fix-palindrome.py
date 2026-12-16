@@ -1,7 +1,6 @@
 def is_palindrome(word):
     left, right = 0, len(word) - 1
     while left < right:
-        # Compare lowercase versions of both characters
         if word[left].lower() != word[right].lower():
             return False
         left += 1
